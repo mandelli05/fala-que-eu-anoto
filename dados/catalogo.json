@@ -1,0 +1,1805 @@
+{
+ "produtos": [
+  {
+   "id": "linha",
+   "nome": "linha de costura",
+   "plural": "linhas de costura",
+   "genero": "f",
+   "falas": [
+    [
+     "linha de costura",
+     "linhas de costura"
+    ],
+    [
+     "linha",
+     "linhas"
+    ],
+    [
+     "linha",
+     "linhas"
+    ],
+    [
+     "linha",
+     "linhas"
+    ],
+    [
+     "linha de costurar",
+     "linhas de costurar"
+    ],
+    [
+     "linha pra costura",
+     "linhas pra costura"
+    ],
+    [
+     "linha de máquina",
+     "linhas de máquina"
+    ],
+    [
+     "retrós",
+     "retrós"
+    ],
+    [
+     "retrós de linha",
+     "retrós de linha"
+    ]
+   ],
+   "desenho": "carretel",
+   "preco": 4.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [
+    "carretel",
+    "carretéis",
+    "tubo",
+    "tubos",
+    "retrós",
+    "retrós"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "linha-bordar",
+   "nome": "linha de bordar",
+   "plural": "linhas de bordar",
+   "genero": "f",
+   "falas": [
+    [
+     "linha de bordar",
+     "linhas de bordar"
+    ],
+    [
+     "linha de bordado",
+     "linhas de bordado"
+    ],
+    [
+     "linha pra bordar",
+     "linhas pra bordar"
+    ],
+    [
+     "linha pra bordado",
+     "linhas pra bordado"
+    ],
+    [
+     "meada",
+     "meadas"
+    ],
+    [
+     "meada de linha",
+     "meadas de linha"
+    ],
+    [
+     "linha de ponto cruz",
+     "linhas de ponto cruz"
+    ],
+    [
+     "linha pra ponto cruz",
+     "linhas pra ponto cruz"
+    ]
+   ],
+   "desenho": "meada",
+   "preco": 2.5,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [
+    "meada",
+    "meadas"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "linha-croche",
+   "nome": "linha de crochê",
+   "plural": "linhas de crochê",
+   "genero": "f",
+   "falas": [
+    [
+     "linha de crochê",
+     "linhas de crochê"
+    ],
+    [
+     "linha pra crochê",
+     "linhas pra crochê"
+    ],
+    [
+     "linha de fazer crochê",
+     "linhas de fazer crochê"
+    ],
+    [
+     "fio de crochê",
+     "fios de crochê"
+    ]
+   ],
+   "desenho": "novelo",
+   "preco": 12.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [
+    "novelo",
+    "novelos",
+    "rolo",
+    "rolos"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "barbante",
+   "nome": "barbante",
+   "plural": "barbantes",
+   "genero": "m",
+   "falas": [
+    [
+     "barbante",
+     "barbantes"
+    ],
+    [
+     "barbante",
+     "barbantes"
+    ],
+    [
+     "barbante de crochê",
+     "barbantes de crochê"
+    ],
+    [
+     "barbante pra crochê",
+     "barbantes pra crochê"
+    ]
+   ],
+   "desenho": "cone",
+   "preco": 19.9,
+   "venda": "un",
+   "cor": true,
+   "medida": {
+    "tipo": "nº",
+    "valores": [
+     4,
+     6,
+     8
+    ]
+   },
+   "embalagem": [
+    "rolo",
+    "rolos",
+    "cone",
+    "cones",
+    "novelo",
+    "novelos"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "la",
+   "nome": "lã",
+   "plural": "lãs",
+   "genero": "f",
+   "falas": [
+    [
+     "lã",
+     "lãs"
+    ],
+    [
+     "lã",
+     "lãs"
+    ],
+    [
+     "lã de tricô",
+     "lãs de tricô"
+    ],
+    [
+     "lã pra tricô",
+     "lãs pra tricô"
+    ],
+    [
+     "lãzinha",
+     "lãzinhas"
+    ]
+   ],
+   "desenho": "novelo",
+   "preco": 9.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [
+    "novelo",
+    "novelos",
+    "novelinho",
+    "novelinhos",
+    "rolo",
+    "rolos"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "fio-malha",
+   "nome": "fio de malha",
+   "plural": "fios de malha",
+   "genero": "m",
+   "falas": [
+    [
+     "fio de malha",
+     "fios de malha"
+    ],
+    [
+     "fio de malha",
+     "fios de malha"
+    ]
+   ],
+   "desenho": "cone",
+   "preco": 24.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [
+    "rolo",
+    "rolos",
+    "cone",
+    "cones",
+    "novelo",
+    "novelos"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "agulha",
+   "nome": "agulha de mão",
+   "plural": "agulhas de mão",
+   "genero": "f",
+   "falas": [
+    [
+     "agulha de mão",
+     "agulhas de mão"
+    ],
+    [
+     "agulha",
+     "agulhas"
+    ],
+    [
+     "agulha",
+     "agulhas"
+    ],
+    [
+     "agulha de costura",
+     "agulhas de costura"
+    ],
+    [
+     "agulha de costurar",
+     "agulhas de costurar"
+    ],
+    [
+     "agulha de costurar na mão",
+     "agulhas de costurar na mão"
+    ],
+    [
+     "agulha pra costurar",
+     "agulhas pra costurar"
+    ]
+   ],
+   "desenho": "agulha",
+   "preco": 3.5,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "agulha-croche",
+   "nome": "agulha de crochê",
+   "plural": "agulhas de crochê",
+   "genero": "f",
+   "falas": [
+    [
+     "agulha de crochê",
+     "agulhas de crochê"
+    ],
+    [
+     "agulha pra crochê",
+     "agulhas pra crochê"
+    ],
+    [
+     "agulha de fazer crochê",
+     "agulhas de fazer crochê"
+    ]
+   ],
+   "desenho": "agulha-croche",
+   "preco": 7.9,
+   "venda": "un",
+   "cor": false,
+   "medida": {
+    "tipo": "nº",
+    "valores": [
+     2,
+     2.5,
+     3,
+     3.5,
+     4,
+     4.5,
+     5,
+     6
+    ]
+   },
+   "embalagem": [],
+   "pergunta": [
+    "medida"
+   ]
+  },
+  {
+   "id": "agulha-trico",
+   "nome": "agulha de tricô",
+   "plural": "agulhas de tricô",
+   "genero": "f",
+   "falas": [
+    [
+     "agulha de tricô",
+     "agulhas de tricô"
+    ],
+    [
+     "agulha pra tricô",
+     "agulhas pra tricô"
+    ],
+    [
+     "agulha de fazer tricô",
+     "agulhas de fazer tricô"
+    ]
+   ],
+   "desenho": "agulha-trico",
+   "preco": 11.9,
+   "venda": "un",
+   "cor": false,
+   "medida": {
+    "tipo": "nº",
+    "valores": [
+     3,
+     3.5,
+     4,
+     4.5,
+     5,
+     5.5,
+     6,
+     7,
+     8
+    ]
+   },
+   "embalagem": [],
+   "pergunta": [
+    "medida"
+   ]
+  },
+  {
+   "id": "agulha-maquina",
+   "nome": "agulha de máquina",
+   "plural": "agulhas de máquina",
+   "genero": "f",
+   "falas": [
+    [
+     "agulha de máquina",
+     "agulhas de máquina"
+    ],
+    [
+     "agulha pra máquina",
+     "agulhas pra máquina"
+    ],
+    [
+     "agulha de máquina de costura",
+     "agulhas de máquina de costura"
+    ],
+    [
+     "agulha da máquina",
+     "agulhas da máquina"
+    ]
+   ],
+   "desenho": "agulha",
+   "preco": 2.2,
+   "venda": "un",
+   "cor": false,
+   "medida": {
+    "tipo": "nº",
+    "valores": [
+     9,
+     11,
+     14,
+     16,
+     18
+    ]
+   },
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "botao",
+   "nome": "botão",
+   "plural": "botões",
+   "genero": "m",
+   "falas": [
+    [
+     "botão",
+     "botões"
+    ],
+    [
+     "botão",
+     "botões"
+    ],
+    [
+     "botão",
+     "botões"
+    ],
+    [
+     "botão de camisa",
+     "botões de camisa"
+    ],
+    [
+     "botão de roupa",
+     "botões de roupa"
+    ],
+    [
+     "botãozinho",
+     "botõezinhos"
+    ]
+   ],
+   "desenho": "botao",
+   "preco": 0.6,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "botao-pressao",
+   "nome": "botão de pressão",
+   "plural": "botões de pressão",
+   "genero": "m",
+   "falas": [
+    [
+     "botão de pressão",
+     "botões de pressão"
+    ],
+    [
+     "botão de pressão",
+     "botões de pressão"
+    ],
+    [
+     "botãozinho de pressão",
+     "botõezinhos de pressão"
+    ]
+   ],
+   "desenho": "botao-pressao",
+   "preco": 0.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "ziper",
+   "nome": "zíper",
+   "plural": "zíperes",
+   "genero": "m",
+   "falas": [
+    [
+     "zíper",
+     "zíperes"
+    ],
+    [
+     "zíper",
+     "zíper"
+    ],
+    [
+     "zíper",
+     "zíperes"
+    ],
+    [
+     "zíper",
+     "zíperes"
+    ],
+    [
+     "zíper de calça",
+     "zíper de calça"
+    ],
+    [
+     "zíper de vestido",
+     "zíper de vestido"
+    ],
+    [
+     "zíper invisível",
+     "zíper invisível"
+    ],
+    [
+     "fecho ecler",
+     "fechos ecler"
+    ],
+    [
+     "fecho éclair",
+     "fechos éclair"
+    ],
+    [
+     "zipe",
+     "zipes"
+    ]
+   ],
+   "desenho": "ziper",
+   "preco": 3.9,
+   "venda": "un",
+   "cor": true,
+   "medida": {
+    "tipo": "cm",
+    "valores": [
+     10,
+     12,
+     15,
+     18,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     60,
+     70
+    ]
+   },
+   "embalagem": [],
+   "pergunta": [
+    "medida",
+    "cor"
+   ]
+  },
+  {
+   "id": "elastico",
+   "nome": "elástico",
+   "plural": "elásticos",
+   "genero": "m",
+   "falas": [
+    [
+     "elástico",
+     "elásticos"
+    ],
+    [
+     "elástico",
+     "elástico"
+    ],
+    [
+     "elástico",
+     "elásticos"
+    ],
+    [
+     "elástico de roupa",
+     "elástico de roupa"
+    ],
+    [
+     "elástico de calça",
+     "elástico de calça"
+    ],
+    [
+     "elástico pra cintura",
+     "elástico pra cintura"
+    ]
+   ],
+   "desenho": "elastico",
+   "preco": 1.9,
+   "venda": "m",
+   "cor": true,
+   "medida": {
+    "tipo": "mm",
+    "valores": [
+     5,
+     7,
+     10,
+     15,
+     20,
+     25,
+     30,
+     40
+    ]
+   },
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "fita-cetim",
+   "nome": "fita de cetim",
+   "plural": "fitas de cetim",
+   "genero": "f",
+   "falas": [
+    [
+     "fita de cetim",
+     "fitas de cetim"
+    ],
+    [
+     "fita de cetim",
+     "fita de cetim"
+    ],
+    [
+     "fita",
+     "fitas"
+    ],
+    [
+     "fitinha",
+     "fitinhas"
+    ],
+    [
+     "fitinha de cetim",
+     "fitinhas de cetim"
+    ],
+    [
+     "fita pra laço",
+     "fita pra laço"
+    ]
+   ],
+   "desenho": "fita",
+   "preco": 1.5,
+   "venda": "m",
+   "cor": true,
+   "medida": {
+    "tipo": "mm",
+    "valores": [
+     7,
+     10,
+     15,
+     22,
+     38
+    ]
+   },
+   "embalagem": [],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "fita-metrica",
+   "nome": "fita métrica",
+   "plural": "fitas métricas",
+   "genero": "f",
+   "falas": [
+    [
+     "fita métrica",
+     "fitas métricas"
+    ],
+    [
+     "fita métrica",
+     "fita métrica"
+    ],
+    [
+     "fita de medir",
+     "fitas de medir"
+    ],
+    [
+     "fita métrica de costureira",
+     "fitas métricas de costureira"
+    ]
+   ],
+   "desenho": "fita-metrica",
+   "preco": 5.9,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "vies",
+   "nome": "viés",
+   "plural": "viés",
+   "genero": "m",
+   "falas": [
+    [
+     "viés",
+     "viés"
+    ],
+    [
+     "viés",
+     "viés"
+    ],
+    [
+     "viés de algodão",
+     "viés de algodão"
+    ]
+   ],
+   "desenho": "fita",
+   "preco": 1.2,
+   "venda": "m",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "renda",
+   "nome": "renda",
+   "plural": "rendas",
+   "genero": "f",
+   "falas": [
+    [
+     "renda",
+     "rendas"
+    ],
+    [
+     "renda",
+     "renda"
+    ],
+    [
+     "rendinha",
+     "rendinhas"
+    ],
+    [
+     "renda de algodão",
+     "renda de algodão"
+    ],
+    [
+     "renda pra pano de prato",
+     "renda pra pano de prato"
+    ]
+   ],
+   "desenho": "renda",
+   "preco": 2.9,
+   "venda": "m",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "sianinha",
+   "nome": "sianinha",
+   "plural": "sianinhas",
+   "genero": "f",
+   "falas": [
+    [
+     "sianinha",
+     "sianinhas"
+    ],
+    [
+     "sianinha",
+     "sianinha"
+    ]
+   ],
+   "desenho": "sianinha",
+   "preco": 1.4,
+   "venda": "m",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "velcro",
+   "nome": "velcro",
+   "plural": "velcros",
+   "genero": "m",
+   "falas": [
+    [
+     "velcro",
+     "velcros"
+    ],
+    [
+     "velcro",
+     "velcro"
+    ],
+    [
+     "velcro de costurar",
+     "velcro de costurar"
+    ],
+    [
+     "velcro pra costurar",
+     "velcro pra costurar"
+    ]
+   ],
+   "desenho": "velcro",
+   "preco": 4.5,
+   "venda": "m",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "cordao",
+   "nome": "cordão",
+   "plural": "cordões",
+   "genero": "m",
+   "falas": [
+    [
+     "cordão",
+     "cordões"
+    ],
+    [
+     "cordão",
+     "cordão"
+    ],
+    [
+     "cordãozinho",
+     "cordãozinho"
+    ],
+    [
+     "cordão de capuz",
+     "cordão de capuz"
+    ]
+   ],
+   "desenho": "cordao",
+   "preco": 1.8,
+   "venda": "m",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "entretela",
+   "nome": "entretela",
+   "plural": "entretelas",
+   "genero": "f",
+   "falas": [
+    [
+     "entretela",
+     "entretelas"
+    ],
+    [
+     "entretela",
+     "entretela"
+    ],
+    [
+     "entretela de colar",
+     "entretela de colar"
+    ]
+   ],
+   "desenho": "tecido",
+   "preco": 7.9,
+   "venda": "m",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "tricoline",
+   "nome": "tricoline",
+   "plural": "tricolines",
+   "genero": "m",
+   "falas": [
+    [
+     "tricoline",
+     "tricolines"
+    ],
+    [
+     "tecido tricoline",
+     "tecido tricoline"
+    ],
+    [
+     "tricoline",
+     "tricoline"
+    ],
+    [
+     "tecido",
+     "tecido"
+    ],
+    [
+     "tecido de algodão",
+     "tecido de algodão"
+    ],
+    [
+     "pano de tricoline",
+     "pano de tricoline"
+    ]
+   ],
+   "desenho": "tecido",
+   "preco": 22.9,
+   "venda": "m",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "feltro",
+   "nome": "feltro",
+   "plural": "feltros",
+   "genero": "m",
+   "falas": [
+    [
+     "feltro",
+     "feltros"
+    ],
+    [
+     "feltro",
+     "feltro"
+    ],
+    [
+     "folha de feltro",
+     "folhas de feltro"
+    ],
+    [
+     "pedaço de feltro",
+     "pedaços de feltro"
+    ]
+   ],
+   "desenho": "tecido",
+   "preco": 3.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [
+    "folha",
+    "folhas",
+    "pedaço",
+    "pedaços"
+   ],
+   "pergunta": [
+    "cor"
+   ]
+  },
+  {
+   "id": "tesoura",
+   "nome": "tesoura",
+   "plural": "tesouras",
+   "genero": "f",
+   "falas": [
+    [
+     "tesoura",
+     "tesouras"
+    ],
+    [
+     "tesoura",
+     "tesouras"
+    ],
+    [
+     "tesourinha",
+     "tesourinhas"
+    ],
+    [
+     "tesoura de costura",
+     "tesouras de costura"
+    ],
+    [
+     "tesoura de cortar tecido",
+     "tesouras de cortar tecido"
+    ],
+    [
+     "tesoura de pano",
+     "tesouras de pano"
+    ]
+   ],
+   "desenho": "tesoura",
+   "preco": 29.9,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "alfinete",
+   "nome": "alfinete",
+   "plural": "alfinetes",
+   "genero": "m",
+   "falas": [
+    [
+     "alfinete",
+     "alfinetes"
+    ],
+    [
+     "alfinete",
+     "alfinetes"
+    ],
+    [
+     "alfinete de costura",
+     "alfinetes de costura"
+    ],
+    [
+     "alfinete de cabecinha",
+     "alfinetes de cabecinha"
+    ]
+   ],
+   "desenho": "alfinete",
+   "preco": 0.2,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "alfinete-seguranca",
+   "nome": "alfinete de segurança",
+   "plural": "alfinetes de segurança",
+   "genero": "m",
+   "falas": [
+    [
+     "alfinete de segurança",
+     "alfinetes de segurança"
+    ],
+    [
+     "alfinete de segurança",
+     "alfinetes de segurança"
+    ],
+    [
+     "alfinete de fralda",
+     "alfinetes de fralda"
+    ]
+   ],
+   "desenho": "alfinete-seguranca",
+   "preco": 0.3,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "pano-prato",
+   "nome": "pano de prato",
+   "plural": "panos de prato",
+   "genero": "m",
+   "falas": [
+    [
+     "pano de prato",
+     "panos de prato"
+    ],
+    [
+     "pano de prato",
+     "panos de prato"
+    ],
+    [
+     "pano de prato pra bordar",
+     "panos de prato pra bordar"
+    ],
+    [
+     "paninho de prato",
+     "paninhos de prato"
+    ]
+   ],
+   "desenho": "tecido",
+   "preco": 6.9,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "cola-tecido",
+   "nome": "cola de tecido",
+   "plural": "colas de tecido",
+   "genero": "f",
+   "falas": [
+    [
+     "cola de tecido",
+     "colas de tecido"
+    ],
+    [
+     "cola pra tecido",
+     "colas pra tecido"
+    ],
+    [
+     "cola de pano",
+     "colas de pano"
+    ],
+    [
+     "cola pra pano",
+     "colas pra pano"
+    ]
+   ],
+   "desenho": "cola",
+   "preco": 8.9,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [
+    "tubo",
+    "tubos",
+    "vidro",
+    "vidros"
+   ],
+   "pergunta": []
+  },
+  {
+   "id": "cola-quente",
+   "nome": "bastão de cola quente",
+   "plural": "bastões de cola quente",
+   "genero": "m",
+   "falas": [
+    [
+     "bastão de cola quente",
+     "bastões de cola quente"
+    ],
+    [
+     "bastão de cola quente",
+     "bastões de cola quente"
+    ],
+    [
+     "cola quente",
+     "colas quentes"
+    ],
+    [
+     "refil de cola quente",
+     "refis de cola quente"
+    ],
+    [
+     "bastão de cola",
+     "bastões de cola"
+    ]
+   ],
+   "desenho": "cola-quente",
+   "preco": 1.1,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "giz",
+   "nome": "giz de costura",
+   "plural": "giz de costura",
+   "genero": "m",
+   "falas": [
+    [
+     "giz de costura",
+     "giz de costura"
+    ],
+    [
+     "giz",
+     "giz"
+    ],
+    [
+     "giz de alfaiate",
+     "giz de alfaiate"
+    ],
+    [
+     "giz de marcar tecido",
+     "giz de marcar tecido"
+    ],
+    [
+     "giz pra marcar pano",
+     "giz pra marcar pano"
+    ]
+   ],
+   "desenho": "giz",
+   "preco": 2.9,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "dedal",
+   "nome": "dedal",
+   "plural": "dedais",
+   "genero": "m",
+   "falas": [
+    [
+     "dedal",
+     "dedais"
+    ],
+    [
+     "dedal",
+     "dedais"
+    ],
+    [
+     "dedalzinho",
+     "dedaizinhos"
+    ],
+    [
+     "dedal de costura",
+     "dedais de costura"
+    ]
+   ],
+   "desenho": "dedal",
+   "preco": 3.2,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "desmanchador",
+   "nome": "desmanchador de costura",
+   "plural": "desmanchadores de costura",
+   "genero": "m",
+   "falas": [
+    [
+     "desmanchador de costura",
+     "desmanchadores de costura"
+    ],
+    [
+     "desmanchador",
+     "desmanchadores"
+    ],
+    [
+     "abridor de casa",
+     "abridores de casa"
+    ],
+    [
+     "abridor de casa de botão",
+     "abridores de casa de botão"
+    ],
+    [
+     "descosturador",
+     "descosturadores"
+    ]
+   ],
+   "desenho": "desmanchador",
+   "preco": 4.2,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "bobina",
+   "nome": "bobina",
+   "plural": "bobinas",
+   "genero": "f",
+   "falas": [
+    [
+     "bobina",
+     "bobinas"
+    ],
+    [
+     "bobina",
+     "bobinas"
+    ],
+    [
+     "bobina de máquina",
+     "bobinas de máquina"
+    ],
+    [
+     "bobina pra máquina",
+     "bobinas pra máquina"
+    ],
+    [
+     "bobininha",
+     "bobininhas"
+    ]
+   ],
+   "desenho": "bobina",
+   "preco": 1.0,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "oleo",
+   "nome": "óleo de máquina",
+   "plural": "óleos de máquina",
+   "genero": "m",
+   "falas": [
+    [
+     "óleo de máquina",
+     "óleos de máquina"
+    ],
+    [
+     "óleo pra máquina",
+     "óleos pra máquina"
+    ],
+    [
+     "óleo de máquina de costura",
+     "óleos de máquina de costura"
+    ],
+    [
+     "oleozinho de máquina",
+     "oleozinhos de máquina"
+    ]
+   ],
+   "desenho": "oleo",
+   "preco": 9.5,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [
+    "vidro",
+    "vidros",
+    "vidrinho",
+    "vidrinhos",
+    "frasco",
+    "frascos"
+   ],
+   "pergunta": []
+  },
+  {
+   "id": "enchimento",
+   "nome": "enchimento de almofada",
+   "plural": "enchimentos de almofada",
+   "genero": "m",
+   "falas": [
+    [
+     "enchimento de almofada",
+     "enchimentos de almofada"
+    ],
+    [
+     "enchimento",
+     "enchimentos"
+    ],
+    [
+     "enchimento pra almofada",
+     "enchimentos pra almofada"
+    ],
+    [
+     "enchimento de boneca",
+     "enchimentos de boneca"
+    ],
+    [
+     "fibra de enchimento",
+     "fibras de enchimento"
+    ]
+   ],
+   "desenho": "enchimento",
+   "preco": 14.9,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "colchete",
+   "nome": "colchete",
+   "plural": "colchetes",
+   "genero": "m",
+   "falas": [
+    [
+     "colchete",
+     "colchetes"
+    ],
+    [
+     "colchete",
+     "colchetes"
+    ],
+    [
+     "colchete de gancho",
+     "colchetes de gancho"
+    ],
+    [
+     "colchetinho",
+     "colchetinhos"
+    ]
+   ],
+   "desenho": "colchete",
+   "preco": 0.5,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "micanga",
+   "nome": "miçanga",
+   "plural": "miçangas",
+   "genero": "f",
+   "falas": [
+    [
+     "miçanga",
+     "miçangas"
+    ],
+    [
+     "miçanga",
+     "miçangas"
+    ],
+    [
+     "miçanguinha",
+     "miçanguinhas"
+    ],
+    [
+     "miçanga de fazer pulseira",
+     "miçangas de fazer pulseira"
+    ]
+   ],
+   "desenho": "micanga",
+   "preco": 4.9,
+   "venda": "un",
+   "cor": true,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  },
+  {
+   "id": "bastidor",
+   "nome": "bastidor de bordado",
+   "plural": "bastidores de bordado",
+   "genero": "m",
+   "falas": [
+    [
+     "bastidor de bordado",
+     "bastidores de bordado"
+    ],
+    [
+     "bastidor",
+     "bastidores"
+    ],
+    [
+     "bastidor de bordar",
+     "bastidores de bordar"
+    ],
+    [
+     "bastidor pra bordar",
+     "bastidores pra bordar"
+    ]
+   ],
+   "desenho": "bastidor",
+   "preco": 13.9,
+   "venda": "un",
+   "cor": false,
+   "medida": {
+    "tipo": "cm",
+    "valores": [
+     12,
+     15,
+     18,
+     20,
+     25
+    ]
+   },
+   "embalagem": [],
+   "pergunta": [
+    "medida"
+   ]
+  },
+  {
+   "id": "passa-elastico",
+   "nome": "passador de elástico",
+   "plural": "passadores de elástico",
+   "genero": "m",
+   "falas": [
+    [
+     "passador de elástico",
+     "passadores de elástico"
+    ],
+    [
+     "passador de elástico",
+     "passadores de elástico"
+    ],
+    [
+     "passa elástico",
+     "passa elástico"
+    ],
+    [
+     "agulha de passar elástico",
+     "agulhas de passar elástico"
+    ]
+   ],
+   "desenho": "passador",
+   "preco": 3.4,
+   "venda": "un",
+   "cor": false,
+   "medida": null,
+   "embalagem": [],
+   "pergunta": []
+  }
+ ],
+ "cores": [
+  {
+   "id": "branco",
+   "formas": [
+    "branco",
+    "branca",
+    "brancos",
+    "brancas"
+   ],
+   "hex": "#ffffff",
+   "apelidos": []
+  },
+  {
+   "id": "preto",
+   "formas": [
+    "preto",
+    "preta",
+    "pretos",
+    "pretas"
+   ],
+   "hex": "#1b1b1f",
+   "apelidos": []
+  },
+  {
+   "id": "vermelho",
+   "formas": [
+    "vermelho",
+    "vermelha",
+    "vermelhos",
+    "vermelhas"
+   ],
+   "hex": "#d3202b",
+   "apelidos": []
+  },
+  {
+   "id": "azul",
+   "formas": [
+    "azul",
+    "azul",
+    "azuis",
+    "azuis"
+   ],
+   "hex": "#2462d8",
+   "apelidos": []
+  },
+  {
+   "id": "azul-marinho",
+   "formas": [
+    "azul marinho",
+    "azul marinho",
+    "azul marinho",
+    "azul marinho"
+   ],
+   "hex": "#1a2a5c",
+   "apelidos": [
+    "marinho",
+    "azul marinho",
+    "azul-marinho"
+   ]
+  },
+  {
+   "id": "azul-claro",
+   "formas": [
+    "azul claro",
+    "azul clara",
+    "azul claros",
+    "azul claras"
+   ],
+   "hex": "#8ec3f5",
+   "apelidos": [
+    "azul claro",
+    "azul clarinho",
+    "azul bebê",
+    "azul-claro"
+   ]
+  },
+  {
+   "id": "verde",
+   "formas": [
+    "verde",
+    "verde",
+    "verdes",
+    "verdes"
+   ],
+   "hex": "#1f9a4c",
+   "apelidos": []
+  },
+  {
+   "id": "verde-escuro",
+   "formas": [
+    "verde escuro",
+    "verde escura",
+    "verde escuros",
+    "verde escuras"
+   ],
+   "hex": "#0f5132",
+   "apelidos": [
+    "verde escuro",
+    "verde musgo"
+   ]
+  },
+  {
+   "id": "verde-agua",
+   "formas": [
+    "verde água",
+    "verde água",
+    "verde água",
+    "verde água"
+   ],
+   "hex": "#7fd8c4",
+   "apelidos": [
+    "verde água",
+    "verde-água"
+   ]
+  },
+  {
+   "id": "amarelo",
+   "formas": [
+    "amarelo",
+    "amarela",
+    "amarelos",
+    "amarelas"
+   ],
+   "hex": "#f7cf1d",
+   "apelidos": []
+  },
+  {
+   "id": "laranja",
+   "formas": [
+    "laranja",
+    "laranja",
+    "laranjas",
+    "laranjas"
+   ],
+   "hex": "#f4801f",
+   "apelidos": [
+    "laranja",
+    "cor de laranja"
+   ]
+  },
+  {
+   "id": "rosa",
+   "formas": [
+    "rosa",
+    "rosa",
+    "rosas",
+    "rosas"
+   ],
+   "hex": "#f49ac1",
+   "apelidos": [
+    "rosa",
+    "cor de rosa"
+   ]
+  },
+  {
+   "id": "pink",
+   "formas": [
+    "pink",
+    "pink",
+    "pink",
+    "pink"
+   ],
+   "hex": "#e6258a",
+   "apelidos": [
+    "pink",
+    "rosa choque",
+    "rosa pink"
+   ]
+  },
+  {
+   "id": "roxo",
+   "formas": [
+    "roxo",
+    "roxa",
+    "roxos",
+    "roxas"
+   ],
+   "hex": "#6b2fa0",
+   "apelidos": [
+    "roxo"
+   ]
+  },
+  {
+   "id": "lilas",
+   "formas": [
+    "lilás",
+    "lilás",
+    "lilás",
+    "lilás"
+   ],
+   "hex": "#c3a5e3",
+   "apelidos": []
+  },
+  {
+   "id": "marrom",
+   "formas": [
+    "marrom",
+    "marrom",
+    "marrons",
+    "marrons"
+   ],
+   "hex": "#6d4227",
+   "apelidos": [
+    "marrom",
+    "marronzinho"
+   ]
+  },
+  {
+   "id": "bege",
+   "formas": [
+    "bege",
+    "bege",
+    "beges",
+    "beges"
+   ],
+   "hex": "#dcc6a0",
+   "apelidos": [
+    "bege",
+    "creme"
+   ]
+  },
+  {
+   "id": "cru",
+   "formas": [
+    "cru",
+    "crua",
+    "crus",
+    "cruas"
+   ],
+   "hex": "#efe6d2",
+   "apelidos": [
+    "cru",
+    "cor de cru"
+   ]
+  },
+  {
+   "id": "cinza",
+   "formas": [
+    "cinza",
+    "cinza",
+    "cinzas",
+    "cinzas"
+   ],
+   "hex": "#8d9299",
+   "apelidos": []
+  },
+  {
+   "id": "dourado",
+   "formas": [
+    "dourado",
+    "dourada",
+    "dourados",
+    "douradas"
+   ],
+   "hex": "#d6a419",
+   "apelidos": [
+    "dourado",
+    "cor de ouro"
+   ]
+  },
+  {
+   "id": "prateado",
+   "formas": [
+    "prateado",
+    "prateada",
+    "prateados",
+    "prateadas"
+   ],
+   "hex": "#bfc5cc",
+   "apelidos": [
+    "prateado",
+    "prata"
+   ]
+  },
+  {
+   "id": "vinho",
+   "formas": [
+    "vinho",
+    "vinho",
+    "vinho",
+    "vinho"
+   ],
+   "hex": "#6d1530",
+   "apelidos": [
+    "vinho",
+    "bordô"
+   ]
+  }
+ ]
+}

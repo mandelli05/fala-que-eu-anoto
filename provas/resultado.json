@@ -1,0 +1,168 @@
+{
+ "provas": 106,
+ "certas": 83,
+ "base": 52,
+ "tipos": {
+  "pedir": [
+   31,
+   46
+  ],
+  "perguntar preço": [
+   6,
+   6
+  ],
+  "tirar": [
+   8,
+   8
+  ],
+  "mudar": [
+   14,
+   16
+  ],
+  "conversar": [
+   24,
+   30
+  ]
+ },
+ "erros": [
+  {
+   "fala": "barbante oito, cru, quatro rolos",
+   "certo": "<anota> <4> <barbante> <c:cru> <med> <8> <nº>",
+   "disse": "<menos> <8> <barbante> <c:cru> <med> <4> <nº>",
+   "certeza": 0.52
+  },
+  {
+   "fala": "linha azul, quer dizer, verde",
+   "certo": "<anota> <1> <linha> <c:verde>",
+   "disse": "<muda> <linha> <c:verde> <pra> <c:verde>",
+   "certeza": 0.39
+  },
+  {
+   "fala": "é pra um vestido de noiva, eu preciso de cinco metros de renda e três metros de fita de cetim branca",
+   "certo": "<anota> <5> <u:m> <renda> <anota> <3> <u:m> <fita-cetim> <c:branco>",
+   "disse": "<anota> <1> <u:m> <renda> <anota> <5> <u:m> <fita-cetim> <c:branco>",
+   "certeza": 0.62
+  },
+  {
+   "fala": "eu vou querer um bastidor de vinte centímetros e três meadas azul claro",
+   "certo": "<anota> <1> <bastidor> <med> <2> <0> <cm> <anota> <3> <linha-bordar> <c:azul-claro>",
+   "disse": "<anota> <1> <bastidor> <med> <2> <0> <cm> <anota> <3> <bastidor> <med> <2> <0> <cm>",
+   "certeza": 0.56
+  },
+  {
+   "fala": "põe seis metros em vez de cinco",
+   "certo": "<muda> <último> <pra> <6> <u:m>",
+   "disse": "<muda> <último> <pra> <5> <u:m>",
+   "certeza": 0.97
+  },
+  {
+   "fala": "a linha preta são três",
+   "certo": "<muda> <linha> <c:preto> <pra> <3>",
+   "disse": "<muda> <linha> <pra> <3>",
+   "certeza": 1
+  },
+  {
+   "fala": "acho que é só",
+   "certo": "<fecha>",
+   "disse": "<nada>",
+   "certeza": 0.67
+  },
+  {
+   "fala": "por hoje chega",
+   "certo": "<fecha>",
+   "disse": "<nada>",
+   "certeza": 0.71
+  },
+  {
+   "fala": "tá tudo errado",
+   "certo": "<não>",
+   "disse": "<oi>",
+   "certeza": 0.59
+  },
+  {
+   "fala": "não foi isso que eu pedi",
+   "certo": "<não>",
+   "disse": "<fecha>",
+   "certeza": 0.72
+  },
+  {
+   "fala": "meu neto passou na faculdade",
+   "certo": "<nada>",
+   "disse": "<ajuda>",
+   "certeza": 1
+  },
+  {
+   "fala": "peraí que tão batendo na porta",
+   "certo": "<nada>",
+   "disse": "<fora>",
+   "certeza": 0.64
+  },
+  {
+   "fala": "um colchete pra fechar a saia",
+   "certo": "<anota> <1> <colchete>",
+   "disse": "<anota> <1> <u:pct> <colchete>",
+   "certeza": 0.71
+  },
+  {
+   "fala": "eu queria aquele negócio de desmanchar costura",
+   "certo": "<anota> <1> <desmanchador>",
+   "disse": "<anota> <1> <linha>",
+   "certeza": 0.96
+  },
+  {
+   "fala": "fio de malha preto, dois rolos",
+   "certo": "<anota> <2> <fio-malha> <c:preto>",
+   "disse": "<menos> <2> <fio-malha> <c:preto>",
+   "certeza": 0.91
+  },
+  {
+   "fala": "linha de crochê branca, três, e uma agulha de crochê dois e meio",
+   "certo": "<anota> <3> <linha-croche> <c:branco> <anota> <1> <agulha-croche> <med> <2> <,> <5> <nº>",
+   "disse": "<anota> <3> <agulha-croche> <med> <2> <,> <5> <nº> <anota> <1> <agulha-croche>",
+   "certeza": 0.62
+  },
+  {
+   "fala": "velcro preto, um metro, pra bolsa do menino",
+   "certo": "<anota> <1> <u:m> <velcro> <c:preto>",
+   "disse": "<menos> <1> <botao> <c:preto>",
+   "certeza": 0.28
+  },
+  {
+   "fala": "bota aí 2 linhas de costura vermelhas 1 zíper vermelho de 18 cm e 4 botões vermelhos",
+   "certo": "<anota> <2> <linha> <c:vermelho> <anota> <1> <ziper> <c:vermelho> <med> <1> <8> <cm> <anota> <4> <botao> <c:vermelho>",
+   "disse": "<anota> <2> <linha> <c:vermelho> <anota> <1> <ziper> <c:vermelho> <med> <1> <8> <cm> <anota> <4> <u:pct> <botao> <c:vermelho>",
+   "certeza": 0.47
+  },
+  {
+   "fala": "eu quero duas, não, três, isso, três linhas pretas",
+   "certo": "<anota> <3> <linha> <c:preto>",
+   "disse": "<anota> <2> <linha> <c:preto> <fora>",
+   "certeza": 0.65
+  },
+  {
+   "fala": "então anota aí: sianinha vermelha, dois metros; renda branca, dois metros; e viés, um rolo",
+   "certo": "<anota> <2> <u:m> <sianinha> <c:vermelho> <anota> <2> <u:m> <renda> <c:branco> <anota> <1> <u:rolo> <vies>",
+   "disse": "<anota> <2> <u:m> <sianinha> <c:vermelho> <anota> <2> <u:rolo> <vies> <c:branco> <anota> <1> <u:m> <renda>",
+   "certeza": 0.48
+  },
+  {
+   "fala": "linha branca pra pregar botão de camisa",
+   "certo": "<anota> <1> <linha> <c:branco>",
+   "disse": "<anota> <1> <botao> <c:branco>",
+   "certeza": 0.63
+  },
+  {
+   "fala": "elástico de um centímetro, cinco metros",
+   "certo": "<anota> <5> <u:m> <elastico> <med> <1> <0> <mm>",
+   "disse": "<anota> <1> <u:m> <elastico> <med> <5> <mm>",
+   "certeza": 0.91
+  },
+  {
+   "fala": "botão preto dez e botão branco dez",
+   "certo": "<anota> <1> <0> <botao> <c:preto> <anota> <1> <0> <botao> <c:branco>",
+   "disse": "<anota> <1> <0> <botao> <c:branco> <anota> <1> <0> <botao> <c:preto>",
+   "certeza": 0.53
+  }
+ ],
+ "ms": 30
+}

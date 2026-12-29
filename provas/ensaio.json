@@ -1,0 +1,238 @@
+[
+{
+"fala": "bom dia minha filha eu queria duas linhas brancas e um zíper preto de 20 centímetros",
+"nota": "<anota> <2> <linha> <c:branco> <anota> <1> <ziper> <c:preto> <med> <2> <0> <cm>"
+},
+{
+"fala": "me vê aí três metros de elástico daquele fininho",
+"nota": "<anota> <3> <u:m> <elastico>"
+},
+{
+"fala": "eu quero linha",
+"nota": "<anota> <1> <linha>"
+},
+{
+"fala": "uma agulha de crochê número três",
+"nota": "<anota> <1> <agulha-croche> <med> <3> <nº>"
+},
+{
+"fala": "duas lã azul, não, azul não, verde",
+"nota": "<anota> <2> <la> <c:verde>"
+},
+{
+"fala": "tira o zíper",
+"nota": "<tira> <ziper>"
+},
+{
+"fala": "não, a linha é preta",
+"nota": "<muda> <linha> <pra> <c:preto>"
+},
+{
+"fala": "mais uma",
+"nota": "<mais> <1> <último>"
+},
+{
+"fala": "é só isso mesmo minha filha",
+"nota": "<fecha>"
+},
+{
+"fala": "quanto que tá o barbante",
+"nota": "<preço> <barbante>"
+},
+{
+"fala": "tem tesoura de picotar",
+"nota": "<preço> <tesoura>"
+},
+{
+"fala": "anota dez botão de camisa branco",
+"nota": "<anota> <1> <0> <botao> <c:branco>"
+},
+{
+"fala": "meia dúzia de botões dourados e um metro e meio de renda branca",
+"nota": "<anota> <6> <botao> <c:dourado> <anota> <1> <,> <5> <u:m> <renda> <c:branco>"
+},
+{
+"fala": "põe um rolo de barbante número 6 cru",
+"nota": "<anota> <1> <barbante> <c:cru> <med> <6> <nº>"
+},
+{
+"fala": "um rolo de fita de cetim vermelha de 15 milímetros",
+"nota": "<anota> <1> <u:rolo> <fita-cetim> <c:vermelho> <med> <1> <5> <mm>"
+},
+{
+"fala": "eu preciso de uma cola pra tecido e de um giz",
+"nota": "<anota> <1> <cola-tecido> <anota> <1> <giz>"
+},
+{
+"fala": "o zíper eu quero de trinta",
+"nota": "<muda> <ziper> <pra> <med> <3> <0> <cm>"
+},
+{
+"fala": "não é esse não, tira",
+"nota": "<tira> <último>"
+},
+{
+"fala": "apaga tudo que eu falei",
+"nota": "<tira> <tudo>"
+},
+{
+"fala": "pode fechar",
+"nota": "<fecha>"
+},
+{
+"fala": "isso mesmo",
+"nota": "<sim>"
+},
+{
+"fala": "não",
+"nota": "<não>"
+},
+{
+"fala": "lê aí o que você escreveu",
+"nota": "<lê>"
+},
+{
+"fala": "eu quero falar com uma pessoa de verdade",
+"nota": "<ajuda>"
+},
+{
+"fala": "boa tarde tudo bem",
+"nota": "<oi>"
+},
+{
+"fala": "obrigada viu Deus te abençoe",
+"nota": "<tchau>"
+},
+{
+"fala": "um quilo de batata",
+"nota": "<fora>"
+},
+{
+"fala": "tá chovendo aí",
+"nota": "<nada>"
+},
+{
+"fala": "cinco metros de viés rosa e cinco de viés azul",
+"nota": "<anota> <5> <u:m> <vies> <c:rosa> <anota> <5> <u:m> <vies> <c:azul>"
+},
+{
+"fala": "três zíper de vinte e dois zíper de trinta",
+"nota": "<anota> <3> <ziper> <med> <2> <0> <cm> <anota> <2> <ziper> <med> <3> <0> <cm>"
+},
+{
+"fala": "aquela fita de medir",
+"nota": "<anota> <1> <fita-metrica>"
+},
+{
+"fala": "uma caixinha de alfinete e um dedal",
+"nota": "<anota> <1> <u:cx> <alfinete> <anota> <1> <dedal>"
+},
+{
+"fala": "linha preta pra pregar botão",
+"nota": "<anota> <1> <linha> <c:preto>"
+},
+{
+"fala": "duas meadas de linha de bordar vermelha",
+"nota": "<anota> <2> <linha-bordar> <c:vermelho>"
+},
+{
+"fala": "eu quero quatro, não, cinco novelos de lã rosa",
+"nota": "<anota> <5> <la> <c:rosa>"
+},
+{
+"fala": "troca a lã rosa por lilás",
+"nota": "<muda> <la> <c:rosa> <pra> <c:lilas>"
+},
+{
+"fala": "bota três em vez de dois",
+"nota": "<muda> <último> <pra> <3>"
+},
+{
+"fala": "vinte e cinco centímetros de velcro branco",
+"nota": "<anota> <2> <5> <u:cm> <velcro> <c:branco>"
+},
+{
+"fala": "uma agulha de máquina 14",
+"nota": "<anota> <1> <agulha-maquina> <med> <1> <4> <nº>"
+},
+{
+"fala": "oi moça eu tô procurando enchimento pra fazer uma almofada",
+"nota": "<anota> <1> <enchimento>"
+},
+{
+"fala": "minha filha vê pra mim se tem viés marrom",
+"nota": "<preço> <vies> <c:marrom>"
+},
+{
+"fala": "meio metro de tecido de algodão azul claro",
+"nota": "<anota> <0> <,> <5> <u:m> <tricoline> <c:azul-claro>"
+},
+{
+"fala": "só mais uma linha branca e pode fechar",
+"nota": "<anota> <1> <linha> <c:branco> <fecha>"
+},
+{
+"fala": "não quero o feltro não",
+"nota": "<tira> <feltro>"
+},
+{
+"fala": "duas tesouras, uma cola quente",
+"nota": "<anota> <2> <tesoura> <anota> <1> <cola-quente>"
+},
+{
+"fala": "quanto que deu",
+"nota": "<lê>"
+},
+{
+"fala": "um par de agulha de tricô número 5",
+"nota": "<anota> <1> <u:par> <agulha-trico> <med> <5> <nº>"
+},
+{
+"fala": "cem botão de pressão prateado",
+"nota": "<anota> <1> <0> <0> <botao-pressao> <c:prateado>"
+},
+{
+"fala": "fecho ecler de calça preto 15 centímetros dois",
+"nota": "<anota> <2> <ziper> <c:preto> <med> <1> <5> <cm>"
+},
+{
+"fala": "dez metros de sianinha amarela",
+"nota": "<anota> <1> <0> <u:m> <sianinha> <c:amarelo>"
+},
+{
+"fala": "não, amarela",
+"nota": "<muda> <último> <pra> <c:amarelo>"
+},
+{
+"fala": "na verdade eu quero é a azul marinho",
+"nota": "<muda> <último> <pra> <c:azul-marinho>"
+},
+{
+"fala": "me dá um pacote de miçanga vermelha",
+"nota": "<anota> <1> <u:pct> <micanga> <c:vermelho>"
+},
+{
+"fala": "três dúzias de botão preto",
+"nota": "<anota> <3> <u:dz> <botao> <c:preto>"
+},
+{
+"fala": "eu não sei mexer com isso não meu filho",
+"nota": "<ajuda>"
+},
+{
+"fala": "aceita cartão do banco do brasil",
+"nota": "<nada>"
+},
+{
+"fala": "tem remédio pra pressão",
+"nota": "<fora>"
+},
+{
+"fala": "põe um bastidor grande de 25",
+"nota": "<anota> <1> <bastidor> <med> <2> <5> <cm>"
+},
+{
+"fala": "cordão branco quatro metros pra pôr no capuz do menino",
+"nota": "<anota> <4> <u:m> <cordao> <c:branco>"
+}
+]

@@ -1,0 +1,3 @@
+__pycache__/
+treino/saida/*.pkl
+node_modules/

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fala que eu anoto</title>
+<meta name="description" content="Fale o que você precisa e a IA escreve o pedido no talão. Feito pra quem tem mais idade. O modelo tem 0,9 MB e roda no próprio celular.">
+<meta name="theme-color" content="#ffd23f">
+<meta property="og:title" content="Fala que eu anoto">
+<meta property="og:description" content="Fale o que você precisa e a IA escreve o pedido no talão. O modelo tem 0,9 MB e roda no próprio celular.">
+<meta property="og:image" content="https://mandelli05.github.io/fala-que-eu-anoto/img/capa.png">
+<meta property="og:url" content="https://mandelli05.github.io/fala-que-eu-anoto/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/atkinson-hyperlegible-next-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <p class="marca">Fala que eu anoto</p>
+  <button type="button" class="voz" id="voz" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="onda" d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg><span>Voz ligada</span></button>
+</header>
+
+<main>
+  <section class="balcao" aria-label="Fazer o pedido">
+    <div class="conversa">
+      <h1 id="diz" aria-live="polite">Oi! O que você precisa hoje?</h1>
+      <p class="ouviu" id="ouviu" hidden></p>
+      <div class="resposta" id="resposta" hidden></div>
+    </div>
+
+    <div class="bloco" id="bloco">
+      <div class="folha">
+        <p class="cabeca"><span>Pedido</span><span class="serie" id="serie">nº 0127</span></p>
+        <ol class="linhas" id="linhas"></ol>
+        <p class="vazia" id="vazia">Aqui eu vou escrevendo o seu pedido.</p>
+        <p class="total"><span>Total</span><span id="total">R$ 0,00</span></p>
+        <p class="carimbo" id="carimbo" hidden>Pedido fechado</p>
+        <svg class="caneta" id="caneta" viewBox="0 0 120 120" aria-hidden="true"><path d="M4 116l7-20 9 9z" fill="#f1c84b" stroke="#14205a" stroke-width="3" stroke-linejoin="round"/><path d="M11 96L88 19l12 12-77 77z" fill="#1d3fa8" stroke="#14205a" stroke-width="3" stroke-linejoin="round"/><path d="M88 19l8-8c4-4 10 2 6 6l-2 14z" fill="#14205a"/><path d="M27 88l58-58" stroke="#7fa0f0" stroke-width="4" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+
+    <div class="fala">
+      <button type="button" class="microfone" id="microfone" disabled><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="5" width="14" height="25" rx="7"/><path d="M10 23a14 14 0 0028 0M24 37v7M16 44h16"/></svg></button>
+      <p class="dica" id="dica">Acordando…</p>
+      <form id="escreve" autocomplete="off">
+        <label for="campo">Prefere escrever?</label>
+        <span><input id="campo" type="text" enterkeyhint="send" placeholder="2 linhas pretas" maxlength="220"><button type="submit" disabled id="anotar">Anotar</button></span>
+      </form>
+    </div>
+
+    <div class="falas">
+      <h2>Ou toque numa destas falas</h2>
+      <ul id="falas"></ul>
+    </div>
+  </section>
+
+  <section class="dentro" id="dentro" hidden aria-labelledby="t-dentro">
+    <h2 id="t-dentro">O que passou pela cabeça dele</h2>
+    <p>Esta é a sua última fala. Embaixo, o que o modelo escreveu, uma ficha por vez. Toque numa ficha pra ver as palavras que ele olhou.</p>
+    <p class="palavras" id="palavras"></p>
+    <ul class="fichas" id="fichas"></ul>
+    <p class="barrou" id="barrou" hidden></p>
+  </section>
+
+  <section class="prova" aria-labelledby="t-prova">
+    <h2 id="t-prova">A prova</h2>
+    <div id="prova"></div>
+  </section>
+
+  <section class="feito" aria-labelledby="t-feito">
+    <h2 id="t-feito">Como foi feito</h2>
+    <dl>
+      <div><dt>De onde veio a ideia</dt><dd>Eu trabalho numa loja de aviamentos. Muito cliente tem mais idade e trava na hora de fechar a compra no site. No balcão ninguém trava: fala, e a gente anota.</dd></div>
+      <div><dt>O treino</dt><dd>Um programa inventou 450 mil falas de balcão, com erro de concordância, “não, minto” e tudo. O modelo aprendeu com elas, do zero, numa CPU de 2 núcleos.</dd></div>
+      <div><dt>A trava</dt><dd>O modelo só consegue escrever o que existe na loja. Tesoura não ganha cor e zíper não ganha número de agulha.</dd></div>
+      <div><dt>Quem decide</dt><dd>Quando a certeza é baixa, ele pergunta antes de anotar. E nada fecha sem a pessoa ouvir o pedido inteiro e dizer sim.</dd></div>
+    </dl>
+    <p><a class="codigo" href="https://github.com/mandelli05/fala-que-eu-anoto">Ver o código e o treino</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>A loja, os preços e os pedidos são de exemplo. Nada é comprado aqui.</p>
+  <p>Quem passa a voz para texto é o seu navegador. Quem entende o pedido é o modelo, que roda nesta página, sem servidor.</p>
+  <p>Feito por Matheus Mandelli, engenheiro de IA. <a href="https://mandelli05.github.io">Portfólio</a> <a href="https://github.com/mandelli05">GitHub</a> <a href="https://www.linkedin.com/in/matheusmandelli">LinkedIn</a></p>
+</footer>
+<script type="module" src="js/pagina.js"></script>
+</body>
+</html>
